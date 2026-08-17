@@ -1,3 +1,5 @@
+
+
 # Opensea Clone
 
 > Demo Site : [opensea-clone-jet-nine.vercel.app](https://opensea-clone-jet-nine.vercel.app/)
@@ -13,6 +15,8 @@ This is the Web3 dApp building with
 This app is running on `Goerli` ETH Testing Network.<br>
 You can get some free `Goerli Eth` from [GOERLI FAUCET](https://goerlifaucet.com/) or [here](https://goerli-faucet.pk910.de/),<br>
 so that you can test my App 😆
+
+To run the app locally, use `npm install` and `npm run dev`.
 
 ## Demo
 
